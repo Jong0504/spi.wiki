@@ -11,3 +11,5 @@ spi reference link:
 [spi- cpol cpha](http://blog.csdn.net/ce123_zhouwei/article/details/6923293)
 
 [linux -spi subsystem 1](http://blog.csdn.net/droidphone/article/details/23367051)
+
+[linux -spi subsystem 2](http://blog.csdn.net/droidphone/article/details/23932447)
