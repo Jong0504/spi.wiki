@@ -7,3 +7,5 @@ spi reference link:
 [http://blog.csdn.net/ce123_zhouwei/article/details/6897293](http://blog.csdn.net/ce123_zhouwei/article/details/6897293)
 
 [spi vs i2c](http://blog.csdn.net/ce123_zhouwei/article/details/6878547)
+
+[spi- cpol cpha](http://blog.csdn.net/ce123_zhouwei/article/details/6923293)
