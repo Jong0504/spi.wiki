@@ -13,3 +13,5 @@ spi reference link:
 [linux -spi subsystem 1](http://blog.csdn.net/droidphone/article/details/23367051)
 
 [linux -spi subsystem 2](http://blog.csdn.net/droidphone/article/details/23932447)
+
+[linux -spi subsystem 3](http://blog.csdn.net/droidphone/article/details/24353293)
