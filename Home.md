@@ -9,3 +9,5 @@ spi reference link:
 [spi vs i2c](http://blog.csdn.net/ce123_zhouwei/article/details/6878547)
 
 [spi- cpol cpha](http://blog.csdn.net/ce123_zhouwei/article/details/6923293)
+
+[linux -spi subsystem 1](http://blog.csdn.net/droidphone/article/details/23367051)
