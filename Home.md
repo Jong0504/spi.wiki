@@ -1,0 +1,4 @@
+Welcome to the spi wiki!
+
+spi reference link:
+[http://blog.csdn.net/ce123_zhouwei/article/details/6895408](http://blog.csdn.net/ce123_zhouwei/article/details/6895408)
