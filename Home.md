@@ -15,3 +15,5 @@ spi reference link:
 [linux -spi subsystem 2](http://blog.csdn.net/droidphone/article/details/23932447)
 
 [linux -spi subsystem 3](http://blog.csdn.net/droidphone/article/details/24353293)
+
+[linux -mtd](http://opensourceforu.com/2012/01/working-with-mtd-devices/)
